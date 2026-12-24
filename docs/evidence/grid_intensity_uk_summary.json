@@ -3,8 +3,8 @@
   "source": "NESO/UK Carbon Intensity API",
   "window": "API intensity/date response (half-hourly forecast)",
   "count_points": 48,
-  "min_g_per_kwh": 62.0,
-  "avg_g_per_kwh": 77.19,
-  "max_g_per_kwh": 120.0,
-  "generated_utc": "2026-12-23T13:35:46.490521+00:00"
+  "min_g_per_kwh": 34.0,
+  "avg_g_per_kwh": 49.21,
+  "max_g_per_kwh": 65.0,
+  "generated_utc": "2026-12-24T13:41:24.936629+00:00"
 }
